@@ -86,7 +86,7 @@ OOPS!!!
 
 ## ## Note: If you understand the above force analysis you can see that the rear steering problem is compounded by the fact that the force vector would be in the opposite direction at low speeds on the rear tire. At some point the force vector would flip directions depending on the centripetal force the car is generating.  When that flip in direction occurs a spike in the traction required would also occur. Spikes (in this case) are bad.
 
-## [https://www.quora.com/Why-do-cars-steer-with-their-front-wheels-and-not-with-their-back-wheels](for more answers)
+ [https://www.quora.com/Why-do-cars-steer-with-their-front-wheels-and-not-with-their-back-wheels](for more answers)
 ***
 
 # Why does a car have 4 wheels but an auto has only 3?
